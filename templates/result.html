@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body
+{% if triage == "RED" %}
+style="background-color:red; color:white;"
+{% elif triage == "YELLOW" %}
+style="background-color:yellow; color:black;"
+{% elif triage == "GREEN" %}
+style="background-color:green; color:white;"
+{% endif %}
+>
+
+<h1>Triage Result: {{ triage }}</h1>
+<p>{{ reason }}</p>
+
+</body>
+</html>
